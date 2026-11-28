@@ -4,7 +4,7 @@
 
 :root{
   --paper:#f7f7f5;--ink:#141310;--ink-soft:#3c3c39;--gray:#6b6b66;
-  --accent:#b03a2e;--box:#f0f0ec;--rule-light:#cfcfca;
+  --accent:#b03a2e;--accent-ring:#c44a33;--box:#f0f0ec;--rule-light:#cfcfca;
   /* One spacing scale. Every vertical gap on the page comes from these
      tokens, so the rhythm is even from masthead to colophon. */
   --sp-1:8px;--sp-2:16px;--sp-3:24px;--sp-4:32px;
@@ -111,7 +111,7 @@ nav.menu{position:sticky;top:calc(var(--topchrome) + 10px);z-index:60;margin:var
 nav.menu.fits .menu-track{justify-content:space-between}
 nav.menu a{flex:1 1 0;min-width:0;text-align:center;font-family:var(--sans);font-size:var(--fs-label);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--paper);text-decoration:none;padding:7px 13px;border-radius:999px;border:1px solid transparent;white-space:nowrap;transition:color .2s ease-out,border-color .2s ease-out,background-color .2s ease-out,transform .25s ease-out}
 nav.menu a:hover{border-color:var(--rule-light);color:#fff}
-nav.menu a.active{background:var(--accent);color:#fff;border-color:var(--accent);animation:pillPop .38s cubic-bezier(.22,.8,.3,1)}
+nav.menu a.active{background:var(--accent);color:#fff;border-color:var(--accent-ring);animation:pillPop .38s cubic-bezier(.22,.8,.3,1)}
 @keyframes pillPop{0%{transform:scale(1)}35%{transform:scale(1.12)}100%{transform:scale(1)}}
 nav.menu::before,nav.menu::after{content:"";position:absolute;top:0;bottom:0;width:46px;z-index:2;pointer-events:none;opacity:0;transition:opacity .25s ease}
 nav.menu::before{left:0;border-radius:999px 0 0 999px;background:linear-gradient(to right,rgba(107,106,101,1) 18%,rgba(107,106,101,0))}

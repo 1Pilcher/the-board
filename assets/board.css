@@ -194,6 +194,13 @@ nav.menu a:hover{border-color:var(--rule-light);color:#fff}
    channel; the identical step on the Board red #b03a2e gives
    --accent-ring, #c44a33. */
 nav.menu a.active{background:var(--accent);color:#fff;border-color:var(--accent-ring);animation:pillPop .38s cubic-bezier(.22,.8,.3,1)}
+/* Coffee to Kalshi exemption (Nov 28, 2026, Josh's order): Coffee
+   alone carries the tx-done switch, and when its world turns green
+   its selected pill fills #76b900 under its own local rule — so in
+   that state the ring takes the same (+20,+16,+5) step on the
+   green: #8ac905. No other page ever sets tx-done, so this rule
+   can match nothing else; Coffee unswitched keeps the red ring. */
+html.tx-done nav.menu a.active{border-color:#8ac905}
 /* The pop: each time a pill becomes the active section - scrolling
    down or back up - the script scrolls the container to centre it
    where the natural scroll range allows (end pills highlight in

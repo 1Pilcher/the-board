@@ -143,8 +143,9 @@ nav.menu::before,nav.menu::after{width:34px}
 .kicker .k-left{white-space:nowrap}
 .kicker .k-dot{display:inline-block;width:.15em;height:.15em;border-radius:50%;background:var(--accent);margin:0 .55em;vertical-align:.22em}
 .kicker .k-right{white-space:nowrap}
-.headline{font-family:var(--display);font-weight:900;font-size:var(--fs-heading);line-height:var(--lh-heading);text-wrap:balance;margin:0;display:flex;align-items:center;justify-content:center;gap:.45em}
-.headline::before,.headline::after{content:"";flex:none;width:min(54px,15vw);height:2px;background:var(--ink)}
+.headline{font-family:var(--display);font-weight:900;font-size:clamp(2.6rem,7.5vw,4rem);line-height:var(--lh-heading);text-wrap:balance;margin:0}
+.headline--flanked{display:grid;grid-template-columns:minmax(20px,54px) max-content minmax(20px,54px);align-items:center;justify-content:center;column-gap:.4em}
+.headline--flanked::before,.headline--flanked::after{content:"";height:2px;background:var(--ink)}
 .dek{font-style:italic;font-size:var(--fs-dek);line-height:var(--lh-dek);color:var(--ink-soft);max-width:620px;margin:0 auto}
 .byline{font-family:var(--sans);font-size:var(--fs-label);font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin:var(--sp-3) 0 0}
 .byline .dateline{font-weight:500;color:var(--gray);letter-spacing:.12em;text-transform:none;font-size:var(--fs-label)}

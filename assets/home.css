@@ -113,6 +113,8 @@ nav.menu a{flex:1 1 0;min-width:0;text-align:center;font-family:var(--sans);font
 nav.menu a:hover{border-color:var(--rule-light);color:#fff}
 nav.menu a.active{background:var(--accent);color:#fff;border-color:var(--accent-ring);animation:pillPop .38s cubic-bezier(.22,.8,.3,1)}
 @keyframes pillPop{0%{transform:scale(1)}35%{transform:scale(1.12)}100%{transform:scale(1)}}
+nav.menu a.pill-out,.menu a.pill-out{animation:pillPopOut .38s cubic-bezier(.22,.8,.3,1)}
+@keyframes pillPopOut{0%{transform:scale(1)}35%{transform:scale(.88)}100%{transform:scale(1)}}
 nav.menu::before,nav.menu::after{content:"";position:absolute;top:0;bottom:0;width:46px;z-index:2;pointer-events:none;opacity:0;transition:opacity .25s ease}
 nav.menu::before{left:0;border-radius:999px 0 0 999px;background:linear-gradient(to right,rgba(107,106,101,1) 18%,rgba(107,106,101,0))}
 nav.menu::after{right:0;border-radius:0 999px 999px 0;background:linear-gradient(to left,rgba(107,106,101,1) 18%,rgba(107,106,101,0))}

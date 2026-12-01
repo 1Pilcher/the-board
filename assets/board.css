@@ -1108,9 +1108,9 @@ body:has(.dy-front) nav.menu{display:none}
 .gplate .sp-tag{font-family:"Cormorant Garamond",var(--display);font-style:italic;font-weight:600;font-size:clamp(.95rem,2.4vw,1.15rem);line-height:1.15;margin-top:10px;margin-bottom:12px}
 .gplate .sp-rule{display:block;width:100%;height:1px;background:currentColor;margin:0}
 .gplate .sp-half{text-align:center;text-decoration:none;-webkit-tap-highlight-color:transparent}
-.gplate.split-plate{display:flex;margin:var(--sp-3) 0 var(--sp-2)}
+.gplate.split-plate{display:flex;margin:var(--sp-3) 0 0}
 .gplate.split-plate .sp-half{flex:1 1 0;min-width:0;padding:0 10px}
-.gplate-single{display:flex;justify-content:center;margin:var(--sp-3) 0 var(--sp-2)}
+.gplate-single{display:flex;justify-content:center;margin:var(--sp-3) 0 0}
 .gplate-single .sp-half{flex:none;padding:0}
 .gplate.ground-light .sp-half{color:#141310}
 .gplate.ground-light .sp-tag{color:#141310}

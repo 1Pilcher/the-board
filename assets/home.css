@@ -113,8 +113,6 @@ nav.menu a{flex:1 1 0;min-width:0;text-align:center;font-family:var(--sans);font
 nav.menu a:hover{border-color:var(--rule-light);color:#fff}
 nav.menu a.active{background:var(--accent);color:#fff;border-color:var(--accent-ring);animation:pillPop .38s cubic-bezier(.22,.8,.3,1)}
 @keyframes pillPop{0%{transform:scale(1)}35%{transform:scale(1.12)}100%{transform:scale(1)}}
-nav.menu a.pill-out,.menu a.pill-out{animation:pillPopOut .38s cubic-bezier(.22,.8,.3,1)}
-@keyframes pillPopOut{0%{transform:scale(1)}35%{transform:scale(.88)}100%{transform:scale(1)}}
 nav.menu::before,nav.menu::after{content:"";position:absolute;top:0;bottom:0;width:46px;z-index:2;pointer-events:none;opacity:0;transition:opacity .25s ease}
 nav.menu::before{left:0;border-radius:999px 0 0 999px;background:linear-gradient(to right,rgba(107,106,101,1) 18%,rgba(107,106,101,0))}
 nav.menu::after{right:0;border-radius:0 999px 999px 0;background:linear-gradient(to left,rgba(107,106,101,1) 18%,rgba(107,106,101,0))}
@@ -129,13 +127,15 @@ nav.menu::before,nav.menu::after{width:34px}
 }
 /* Front page headline block: ONE identical head block for every tab
    (Latest, All, Purpose). Same structure in every view:
-   kicker, then heading, then byline, then the rule, then content.
-   One uniform gap, var(--sp-3), between every element in every tab
-   (Josh, Nov 30, 2026): nav to kicker, kicker to heading, heading
-   to rule, and rule to content are all the heading-to-rule gap.
-   The rule under the heading is the same everywhere:
-   54px wide, 2px solid ink, centered. */
-.headline-block{text-align:center;margin:var(--sp-3) auto var(--sp-3);max-width:720px}
+   kicker, then heading, then the long rule, then content.
+   The rhythm is set by the gap Josh picked (Nov 30, 2026): the space
+   between the edition line and the nav bar (the nav's own top margin,
+   var(--sp-3), var(--sp-2) under 700px). That one gap repeats down
+   the whole stack: nav to the mirrored long rule under it, rule to
+   kicker, kicker to heading, heading to the long rule under the
+   heading (the edition line's 1px rule, copied), rule to content. */
+.nav-rule{border-top:1px solid var(--ink);margin:var(--sp-3) 0}
+.headline-block{text-align:center;margin:0 auto var(--sp-3);max-width:720px}
 .kicker{font-family:var(--sans);font-size:var(--fs-label);font-weight:800;letter-spacing:.28em;line-height:1.5;text-transform:uppercase;color:var(--accent);margin:0 0 var(--sp-3);display:block;text-align:center}
 /* The whole kicker string centers as a single block: the left label,
    the dot and the right label are plain inline content, so the full
@@ -155,7 +155,14 @@ nav.menu::before,nav.menu::after{width:34px}
 .dek{font-style:italic;font-size:var(--fs-dek);line-height:var(--lh-dek);color:var(--ink-soft);max-width:620px;margin:0 auto}
 .byline{font-family:var(--sans);font-size:var(--fs-label);font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin:var(--sp-3) 0 0}
 .byline .dateline{font-weight:500;color:var(--gray);letter-spacing:.12em;text-transform:none;font-size:var(--fs-label)}
-.byline-rule{width:54px;border-top:2px solid var(--ink);margin:var(--sp-3) auto 0}
+.head-rule{border-top:1px solid var(--ink);margin:var(--sp-3) 0 0}
+@media(max-width:700px){
+.nav-rule{margin:var(--sp-2) 0}
+.headline-block{margin-bottom:var(--sp-2)}
+.kicker{margin-bottom:var(--sp-2)}
+.head-rule{margin-top:var(--sp-2)}
+#latest-report{margin-top:var(--sp-2)}
+}
 /* Section headings */
 .sec-head{max-width:720px;margin:0 auto;text-align:center}
 .sec-head .sk{font-family:var(--sans);font-size:var(--fs-label);font-weight:800;letter-spacing:.28em;line-height:1.5;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:var(--sp-2)}

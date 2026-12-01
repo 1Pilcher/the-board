@@ -64,6 +64,15 @@
     if(!a) id='today',a=tabs[id];
     links.forEach(function(x){
       var on=x===a;
+      if(!on&&x.classList.contains('active')){
+        // The deselected pill plays the in-pop in reverse (pillPopOut):
+        // it dips below size and settles, the exact opposite of pillPop.
+        x.classList.add('pill-out');
+        x.addEventListener('animationend',function h(ev){
+          if(ev.animationName==='pillPopOut'){ x.classList.remove('pill-out'); x.removeEventListener('animationend',h); }
+        });
+      }
+      if(on) x.classList.remove('pill-out');
       x.classList.toggle('active',on);
       x.setAttribute('aria-selected',on?'true':'false');
     });

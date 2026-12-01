@@ -1074,10 +1074,12 @@ body:has(.dy-front) nav.menu{display:none}
    WIDTH -- it spans exactly the lockup's own width, its ends
    aligned with the outer ends of THE's flanking lines, and it
    is the same line as those flanks: 1px, currentColor. No
-   hover, press or focus growth anywhere. The width is set in
-   em per publication (the word image's height .71em times its
-   canvas aspect: Board 4.405em, Study 4.165em), so it tracks
-   the lockup at every size. The old 2.5rem short rule, its
+   hover, press or focus growth anywhere. Its width is
+   100% of the lockup block it sits inside, so its ends land
+   exactly on the outer ends of THE's flanking lines at every
+   size; on the split plate the two rules are pinned to a
+   shared baseline (flex column, margin-top:auto), so a
+   wrapped tagline cannot drop one rule below the other. The old 2.5rem short rule, its
    2px weight, the .25s growth transition, the :hover/:active/
    :focus-visible growth rules and the .pressing touch handler
    hook are all retired; the handler itself is inert.
@@ -1103,10 +1105,8 @@ body:has(.dy-front) nav.menu{display:none}
 .gplate .le-the{font-size:clamp(.68rem,2vw,1.5rem);letter-spacing:.5em;padding-left:.5em;line-height:1;white-space:nowrap}
 .gplate .g-name{display:block;position:relative}
 .gplate .g-name img{display:block;height:.71em;width:auto;margin:0 auto}
-.gplate .sp-tag{font-family:"Cormorant Garamond",var(--display);font-style:italic;font-weight:600;font-size:clamp(.95rem,2.4vw,1.15rem);line-height:1.15;margin-top:10px}
-.gplate .sp-rule{display:block;height:1px;background:currentColor;margin:12px auto 0;font-size:clamp(1.6rem,6.9vw,5rem)}
-.gplate .sp-board .sp-rule{width:4.405em}
-.gplate .sp-study .sp-rule{width:4.165em}
+.gplate .sp-tag{font-family:"Cormorant Garamond",var(--display);font-style:italic;font-weight:600;font-size:clamp(.95rem,2.4vw,1.15rem);line-height:1.15;margin-top:10px;margin-bottom:12px}
+.gplate .sp-rule{display:block;width:100%;height:1px;background:currentColor;margin:0}
 .gplate .sp-half{text-align:center;text-decoration:none;-webkit-tap-highlight-color:transparent}
 .gplate.split-plate{display:flex;margin:var(--sp-3) 0 var(--sp-2)}
 .gplate.split-plate .sp-half{flex:1 1 0;min-width:0;padding:0 10px}
@@ -1132,14 +1132,13 @@ body:has(.dy-front) nav.menu{display:none}
 .gplate.gplate-single .lk-g{display:block}
 .gplate.gplate-single .le-the{font-size:.3em}
 .gplate.gplate-single .sp-tag{font-size:.23em;margin-top:.3em}
-.gplate.gplate-single .sp-rule{font-size:1em;margin-top:.15em}
+.gplate.gplate-single .sp-rule{margin-top:0}
 @media(max-width:380px){
   .gplate.gplate-single .sp-half{font-size:3.521rem}
 }
 @media(max-width:700px){
   .gplate .lk-g{font-size:clamp(1.6rem,7.5vw,3.4rem)}
-  .gplate .sp-tag{font-size:.92rem;margin-top:3px}
-  .gplate .sp-rule{margin-top:10px;font-size:clamp(1.6rem,7.5vw,3.4rem)}
+  .gplate .sp-tag{font-size:.92rem;margin-top:3px;margin-bottom:10px}
   .gplate.split-plate .sp-half{padding:0 4px}
 }
 @media (prefers-reduced-motion: reduce){

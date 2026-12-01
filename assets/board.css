@@ -214,9 +214,9 @@ html.tx-done nav.menu a.active{border-color:#8ac905}
    neither shows. The script sets data-fade from the menu's own
    scroll position; these rules are the only place the mask lives. */
 nav.menu[data-fade="none"]{-webkit-mask-image:none;mask-image:none}
-nav.menu[data-fade="right"]{-webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 28px),transparent 100%);mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 28px),transparent 100%)}
-nav.menu[data-fade="left"]{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 28px,#000 100%);mask-image:linear-gradient(90deg,transparent 0,#000 28px,#000 100%)}
-nav.menu[data-fade="both"]{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 28px,#000 calc(100% - 28px),transparent 100%)}
+nav.menu[data-fade="right"]{-webkit-mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 64px),rgba(0,0,0,.92) calc(100% - 48px),rgba(0,0,0,.68) calc(100% - 34px),rgba(0,0,0,.38) calc(100% - 20px),rgba(0,0,0,.12) calc(100% - 8px),transparent 100%);mask-image:linear-gradient(90deg,#000 0,#000 calc(100% - 64px),rgba(0,0,0,.92) calc(100% - 48px),rgba(0,0,0,.68) calc(100% - 34px),rgba(0,0,0,.38) calc(100% - 20px),rgba(0,0,0,.12) calc(100% - 8px),transparent 100%)}
+nav.menu[data-fade="left"]{-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.12) 8px,rgba(0,0,0,.38) 20px,rgba(0,0,0,.68) 34px,rgba(0,0,0,.92) 48px,#000 64px,#000 100%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.12) 8px,rgba(0,0,0,.38) 20px,rgba(0,0,0,.68) 34px,rgba(0,0,0,.92) 48px,#000 64px,#000 100%)}
+nav.menu[data-fade="both"]{-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.12) 8px,rgba(0,0,0,.38) 20px,rgba(0,0,0,.68) 34px,rgba(0,0,0,.92) 48px,#000 64px,#000 calc(100% - 64px),rgba(0,0,0,.92) calc(100% - 48px),rgba(0,0,0,.68) calc(100% - 34px),rgba(0,0,0,.38) calc(100% - 20px),rgba(0,0,0,.12) calc(100% - 8px),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.12) 8px,rgba(0,0,0,.38) 20px,rgba(0,0,0,.68) 34px,rgba(0,0,0,.92) 48px,#000 64px,#000 calc(100% - 64px),rgba(0,0,0,.92) calc(100% - 48px),rgba(0,0,0,.68) calc(100% - 34px),rgba(0,0,0,.38) calc(100% - 20px),rgba(0,0,0,.12) calc(100% - 8px),transparent 100%)}
 
 /* ---------- Headline block: Apple scale, newspaper voice ---------- */
 .headline-block{text-align:center;margin:var(--section-gap) auto;max-width:900px}

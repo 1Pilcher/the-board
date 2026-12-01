@@ -1,28 +1,105 @@
-# The Board
+<div align="center">
 
-**What's actually going on.**
+<a href="https://1pilcher.github.io/the-board/">
+  <img src="assets/previews/homepage-board.jpg" alt="The Board: What's actually going on." width="100%">
+</a>
 
-A briefing on geopolitics, money, and influence, written for one reader, by Josh Pilcher.
+<h3>What's actually going on.</h3>
 
-Read it live: **https://1pilcher.github.io/the-board/**
+<p>Long reports that take one big subject whole: what it actually is, who gets paid, how it got this way.</p>
+
+<p><a href="https://1pilcher.github.io/the-board/"><b>Read The Board live</b></a> · By Josh Pilcher · Houston, Texas</p>
+
+</div>
 
 ---
 
-## What it is
+## The Reports
 
-The Board is a briefing on power: who has it, how it moves, and what it costs. Geopolitics, markets, the Fed, commodities, war, trade, elections. The forces that decide what happens next, explained in plain English with the history that makes them make sense.
+Every report starts from a simple question and follows it all the way down: how the thing works, where the money and the power actually sit, and how it came to be shaped the way it is. Nothing here chases the day's headline. The shelf is built to still be worth reading in a year.
 
-Every report is built by a team of analysts working blind. Historians, power mappers, economists, localists, and red teams who hold veto power over any claim that doesn't survive scrutiny. What survives is what gets published.
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://1pilcher.github.io/the-board/reports/2026-11-28-why-we-enjoy/"><img src="assets/previews/why-we-enjoy.jpg" alt="Why We Enjoy Sarcasm, Music, and Art" width="100%"></a><br>
+      <a href="https://1pilcher.github.io/the-board/reports/2026-11-28-why-we-enjoy/"><b>Why We Enjoy Sarcasm, Music, and Art</b></a><br>
+      <sub>November 28, 2026</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://1pilcher.github.io/the-board/reports/2026-11-20-power-of-the-people/"><img src="assets/previews/2026-11-20-power-of-the-people.jpg" alt="The Power of the People" width="100%"></a><br>
+      <a href="https://1pilcher.github.io/the-board/reports/2026-11-20-power-of-the-people/"><b>The Power of the People</b></a><br>
+      <sub>November 20, 2026</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://1pilcher.github.io/the-board/reports/2026-11-13-from-sand-to-signal/"><img src="assets/previews/2026-11-13-from-sand-to-signal.jpg" alt="The iPhone, From Sand to Signal" width="100%"></a><br>
+      <a href="https://1pilcher.github.io/the-board/reports/2026-11-13-from-sand-to-signal/"><b>The iPhone, From Sand to Signal</b></a><br>
+      <sub>November 13, 2026</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://1pilcher.github.io/the-board/reports/2026-11-11-coffee-to-kalshi/"><img src="assets/previews/2026-11-11-coffee-to-kalshi.jpg" alt="Coffee to Kalshi" width="100%"></a><br>
+      <a href="https://1pilcher.github.io/the-board/reports/2026-11-11-coffee-to-kalshi/"><b>Coffee to Kalshi</b></a><br>
+      <sub>November 11, 2026</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://1pilcher.github.io/the-board/reports/2026-11-10-elon-physics/"><img src="assets/previews/2026-11-10-elon-physics.jpg" alt="Elon Musk vs. Physics" width="100%"></a><br>
+      <a href="https://1pilcher.github.io/the-board/reports/2026-11-10-elon-physics/"><b>Elon Musk vs. Physics</b></a><br>
+      <sub>November 10, 2026</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://1pilcher.github.io/the-board/reports/2026-11-10-disney/"><img src="assets/previews/2026-11-10-disney.jpg" alt="What Is Disney Anymore?" width="100%"></a><br>
+      <a href="https://1pilcher.github.io/the-board/reports/2026-11-10-disney/"><b>What Is Disney Anymore?</b></a><br>
+      <sub>November 10, 2026</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://1pilcher.github.io/the-board/reports/2026-11-09-usa-vs-china-ai/"><img src="assets/previews/2026-11-09-usa-vs-china-ai.jpg" alt="USA vs China: Artificial Intelligence" width="100%"></a><br>
+      <a href="https://1pilcher.github.io/the-board/reports/2026-11-09-usa-vs-china-ai/"><b>USA vs China: Artificial Intelligence</b></a><br>
+      <sub>November 9, 2026</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://1pilcher.github.io/the-board/#reports"><b>Browse the full shelf</b></a><br>
+      <sub>Every report keeps its own permanent address.</sub>
+    </td>
+  </tr>
+</table>
 
-## How to read
+---
 
-- **Latest** — the newest report, featured up top.
-- **All** — every report, newest first. Each report keeps its own permanent address, so a new story never buries an old one.
-- **Purpose** — why The Board exists, in the author's own words.
+## The Study
 
-Each report opens with a plain-English bottom line, then the full story.
+<div align="center">
 
-## Why The Board exists
+<a href="https://1pilcher.github.io/the-board/study/">
+  <img src="assets/previews/homepage-study.jpg" alt="The Study: What the Bible actually says." width="100%">
+</a>
+
+</div>
+
+**What the Bible actually says.** A slow, analytical reading of the Bible: what the texts actually say, where they came from, what in them is historical and what is not, and what they have meant since. Evidence first, graded honestly, with the verses on the page.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://1pilcher.github.io/the-board/study/gospel-of-mark/"><img src="assets/previews/gospel-of-mark.jpg" alt="The Gospel of Mark" width="100%"></a><br>
+      <a href="https://1pilcher.github.io/the-board/study/gospel-of-mark/"><b>Session 1 · The Gospel of Mark</b></a><br>
+      <sub>November 21, 2026</sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://1pilcher.github.io/the-board/study/the-texts-behind-mark/"><img src="assets/previews/the-texts-behind-mark.jpg" alt="The Texts Behind Mark" width="100%"></a><br>
+      <a href="https://1pilcher.github.io/the-board/study/the-texts-behind-mark/"><b>Session 2 · The Texts Behind Mark</b></a><br>
+      <sub>November 22, 2026</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Why this exists
 
 > I don't have a ton of time. It's hard to keep up.
 >
@@ -34,18 +111,12 @@ Each report opens with a plain-English bottom line, then the full story.
 >
 > What that looks like in a year, who knows.
 
-## Structure
-
-- `index.html` — the homepage (Today, Reports, Purpose).
-- `daily/YYYY-MM/YYYY-MM-DD-daily-HHMM/index.html` — each Daily edition in its own dated folder, grouped by month.
-- `reports/YYYY-MM-DD-<topic>/index.html` — each long report in its own dated folder. The seven reports' original root addresses carry redirect stubs that forward to the new locations.
-- `lab/<name>/index.html` — prototypes and specimen pages, kept off the root.
-- `assets/` — the shared style sheets and scripts every page builds on.
-
-## Format
-
-Every report is a standalone longform piece in the same design system: cream paper, near-black ink, a lighter red accent, PT Serif body text, and a visual in every section. Static pages, no animations, built to read beautifully on any screen, phone, laptop, or desktop.
-
 ---
 
-By Josh Pilcher · Houston, Texas
+<div align="center">
+
+<p><sub>The Board and The Study are published from this repository as plain static pages, set in Playfair Display and PT Serif. The Board runs on a neutral ground with a single red. The Study runs in slate and royal blue.</sub></p>
+
+<p>By Josh Pilcher · Houston, Texas</p>
+
+</div>

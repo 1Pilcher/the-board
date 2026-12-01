@@ -135,7 +135,10 @@ nav.menu::before,nav.menu::after{width:34px}
    kicker, kicker to heading, heading to the long rule under the
    heading (the edition line's 1px rule, copied), rule to content. */
 .nav-rule{border-top:1px solid var(--ink);margin:var(--sp-3) 0 calc(var(--sp-3) - 2px)}
-.headline-block{text-align:center;margin:0 auto var(--sp-3);max-width:720px}
+/* No rule under the tab titles (Josh, Dec 1, 2026: the line is
+   gone). The title-to-content gap is 33px, double the old
+   title-to-rule gap, on every view of both homepages. */
+.headline-block{text-align:center;margin:0 auto 33px;max-width:720px}
 .kicker{font-family:var(--sans);font-size:var(--fs-label);font-weight:800;letter-spacing:.28em;line-height:1.15;text-transform:uppercase;color:var(--accent);margin:0 0 var(--sp-3);display:block;text-align:center}
 /* The whole kicker string centers as a single block: the left label,
    the dot and the right label are plain inline content, so the full
@@ -155,12 +158,10 @@ nav.menu::before,nav.menu::after{width:34px}
 .dek{font-style:italic;font-size:var(--fs-dek);line-height:var(--lh-dek);color:var(--ink-soft);max-width:620px;margin:0 auto}
 .byline{font-family:var(--sans);font-size:var(--fs-label);font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin:var(--sp-3) 0 0}
 .byline .dateline{font-weight:500;color:var(--gray);letter-spacing:.12em;text-transform:none;font-size:var(--fs-label)}
-.head-rule{border-top:1px solid var(--ink);margin:var(--sp-3) 0 0}
 @media(max-width:700px){
 .nav-rule{margin:var(--sp-2) 0 calc(var(--sp-2) - 2px)}
-.headline-block{margin-bottom:var(--sp-2)}
+.headline-block{margin-bottom:33px}
 .kicker{margin-bottom:var(--sp-2)}
-.head-rule{margin-top:var(--sp-2)}
 #latest-report{margin-top:var(--sp-2)}
 }
 /* Section headings */

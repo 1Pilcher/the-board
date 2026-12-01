@@ -131,8 +131,7 @@ nav.menu::before,nav.menu::after{width:34px}
    One uniform gap, var(--sp-3), between every element in every tab
    (Josh, Nov 30, 2026): nav to kicker, kicker to heading, heading
    to rule, and rule to content are all the heading-to-rule gap.
-   The heading is flanked by short rules at mid-height, like the
-   nameplate's THE. The rule under it is the same everywhere:
+   The rule under the heading is the same everywhere:
    54px wide, 2px solid ink, centered. */
 .headline-block{text-align:center;margin:var(--sp-3) auto var(--sp-3);max-width:720px}
 .kicker{font-family:var(--sans);font-size:var(--fs-label);font-weight:800;letter-spacing:.28em;line-height:1.5;text-transform:uppercase;color:var(--accent);margin:0 0 var(--sp-3);display:block;text-align:center}
@@ -144,8 +143,13 @@ nav.menu::before,nav.menu::after{width:34px}
 .kicker .k-dot{display:inline-block;width:.15em;height:.15em;border-radius:50%;background:var(--accent);margin:0 .55em;vertical-align:.22em}
 .kicker .k-right{white-space:nowrap}
 .headline{font-family:var(--display);font-weight:900;font-size:clamp(2.6rem,7.5vw,4rem);line-height:var(--lh-heading);text-wrap:balance;margin:0}
-.headline--flanked{display:grid;grid-template-columns:minmax(20px,54px) max-content minmax(20px,54px);align-items:center;justify-content:center;column-gap:.4em}
-.headline--flanked::before,.headline--flanked::after{content:"";height:2px;background:var(--ink)}
+/* Page-open pop (Josh, Nov 30, 2026): every structural element pops
+   into place once when the page opens — a short, subtle fade-and-rise,
+   all at once, then the page is simply normal. Nothing is tied to
+   scrolling; elements below the fold have already popped. */
+@keyframes pagepop{from{opacity:0;transform:translateY(6px) scale(.995)}to{opacity:1;transform:none}}
+.page>*,section>*{animation:pagepop .35s ease-out both}
+@media (prefers-reduced-motion:reduce){.page>*,section>*{animation:none}}
 .dek{font-style:italic;font-size:var(--fs-dek);line-height:var(--lh-dek);color:var(--ink-soft);max-width:620px;margin:0 auto}
 .byline{font-family:var(--sans);font-size:var(--fs-label);font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin:var(--sp-3) 0 0}
 .byline .dateline{font-weight:500;color:var(--gray);letter-spacing:.12em;text-transform:none;font-size:var(--fs-label)}

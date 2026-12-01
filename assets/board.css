@@ -1069,30 +1069,18 @@ body:has(.dy-front) nav.menu{display:none}
    mark. The washed 55% resting renders are RETIRED; no
    washed variant exists anywhere. The furniture is never
    dimmed either.
-   LINK TREATMENT: the only hover distinction is the rule.
-   On hover/active/focus -- and, on touch, for the whole
-   duration of a press -- the lockup's OWN short rule grows
-   from 2.5rem to the full width of the lockup itself (width,
-   .25s ease-out \u2014 the nav bar's transform timing; nav.menu
-   a runs color .2s ease-out and transform .25s ease-out).
-   One line only, still once settled; no bounce, no overshoot,
-   no looping. The rule sits inside .lk-g -- the lockup block,
-   which also holds the tagline -- and grows to width:100% of
-   it, so at full growth its ends land exactly on the outer
-   ends of THE's flanking lines in every engine (Josh,
-   Nov 22, 2026: the grown line aligns with the lines and the
-   words above it). The rule is centered BY CONSTRUCTION --
-   left:50% + translateX(-50%), never auto margins -- so the
-   growth opens symmetrically from the center in every
-   engine, at every animated width. TOUCH: touch browsers do
-   not sustain :hover or :active during a press (verified by
-   frame sampling: neither pseudo-class engages for the
-   press's duration), so the homepages carry a tiny inline
-   pointer handler that holds a .pressing class on the link
-   from pointerdown to pointerup/cancel/leave; .pressing
-   grows the rule exactly as :hover does, for as long as the
-   finger is down. A lockup that is not a link keeps its
-   short, static rule.
+   UNDER-RULE (Dec 1, 2026, Josh, superseding the Nov 22 growth
+   treatment): the rule under each lockup is STATIC and FULL
+   WIDTH -- it spans exactly the lockup's own width, its ends
+   aligned with the outer ends of THE's flanking lines, and it
+   is the same line as those flanks: 1px, currentColor. No
+   hover, press or focus growth anywhere. The width is set in
+   em per publication (the word image's height .71em times its
+   canvas aspect: Board 4.405em, Study 4.165em), so it tracks
+   the lockup at every size. The old 2.5rem short rule, its
+   2px weight, the .25s growth transition, the :hover/:active/
+   :focus-visible growth rules and the .pressing touch handler
+   hook are all retired; the handler itself is inert.
    TAGLINE GAP (Josh, Nov 22, 2026): the tagline sits tight
    under the word \u2014 line-height 1.15, not the inherited 1.85,
    and cut margins \u2014 so the word-to-tagline gap reads in the
@@ -1116,7 +1104,9 @@ body:has(.dy-front) nav.menu{display:none}
 .gplate .g-name{display:block;position:relative}
 .gplate .g-name img{display:block;height:.71em;width:auto;margin:0 auto}
 .gplate .sp-tag{font-family:"Cormorant Garamond",var(--display);font-style:italic;font-weight:600;font-size:clamp(.95rem,2.4vw,1.15rem);line-height:1.15;margin-top:10px}
-.gplate .sp-rule{display:block;position:relative;left:50%;transform:translateX(-50%);width:2.5rem;height:2px;margin:12px 0 0;font-size:clamp(1.6rem,6.9vw,5rem);transition:width .25s ease-out}
+.gplate .sp-rule{display:block;height:1px;background:currentColor;margin:12px auto 0;font-size:clamp(1.6rem,6.9vw,5rem)}
+.gplate .sp-board .sp-rule{width:4.405em}
+.gplate .sp-study .sp-rule{width:4.165em}
 .gplate .sp-half{text-align:center;text-decoration:none;-webkit-tap-highlight-color:transparent}
 .gplate.split-plate{display:flex;margin:var(--sp-3) 0 var(--sp-2)}
 .gplate.split-plate .sp-half{flex:1 1 0;min-width:0;padding:0 10px}
@@ -1129,8 +1119,6 @@ body:has(.dy-front) nav.menu{display:none}
 .gplate.ground-dark .sp-tag{color:#ffffff}
 .gplate.ground-dark .sp-rule{background:#ffffff}
 .gplate a.sp-half{cursor:pointer}
-.gplate a.sp-half.pressing .sp-rule{width:100%}
-.gplate a.sp-board:hover .sp-rule,.gplate a.sp-board:active .sp-rule,.gplate a.sp-board:focus-visible .sp-rule,a:hover .gplate .sp-board .sp-rule,a:active .gplate .sp-board .sp-rule,a:focus-visible .gplate .sp-board .sp-rule,.gplate a.sp-study:hover .sp-rule,.gplate a.sp-study:active .sp-rule,.gplate a.sp-study:focus-visible .sp-rule,a:hover .gplate .sp-study .sp-rule,a:active .gplate .sp-study .sp-rule,a:focus-visible .gplate .sp-study .sp-rule{width:100%}
 .gplate.gplate-single .sp-half{font-size:clamp(4.225rem,13.38vw,9.296rem)}
 .gplate.gplate-single .lk-g{font-size:1em}
 /* Single plate only: the lockup stands as a block, never an
@@ -1144,7 +1132,7 @@ body:has(.dy-front) nav.menu{display:none}
 .gplate.gplate-single .lk-g{display:block}
 .gplate.gplate-single .le-the{font-size:.3em}
 .gplate.gplate-single .sp-tag{font-size:.23em;margin-top:.3em}
-.gplate.gplate-single .sp-rule{font-size:1em;width:.5em;height:.025em;margin-top:.15em}
+.gplate.gplate-single .sp-rule{font-size:1em;margin-top:.15em}
 @media(max-width:380px){
   .gplate.gplate-single .sp-half{font-size:3.521rem}
 }

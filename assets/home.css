@@ -128,13 +128,14 @@ nav.menu::before,nav.menu::after{width:34px}
 /* Front page headline block: ONE identical head block for every tab
    (Latest, All, Purpose). Same structure in every view:
    kicker, then heading, then byline, then the rule, then content.
-   Same spacing between each element in every tab:
-   kicker to heading var(--sp-2), heading to byline var(--sp-3),
-   byline to rule var(--sp-3), rule to content var(--sp-5)
-   (the block's bottom margin). The rule is the same everywhere:
+   One uniform gap, var(--sp-3), between every element in every tab
+   (Josh, Nov 30, 2026): nav to kicker, kicker to heading, heading
+   to rule, and rule to content are all the heading-to-rule gap.
+   The heading is flanked by short rules at mid-height, like the
+   nameplate's THE. The rule under it is the same everywhere:
    54px wide, 2px solid ink, centered. */
-.headline-block{text-align:center;margin:var(--view-top) auto var(--sp-5);max-width:720px}
-.kicker{font-family:var(--sans);font-size:var(--fs-label);font-weight:800;letter-spacing:.28em;line-height:1.5;text-transform:uppercase;color:var(--accent);margin:0 0 var(--sp-2);display:block;text-align:center}
+.headline-block{text-align:center;margin:var(--sp-3) auto var(--sp-3);max-width:720px}
+.kicker{font-family:var(--sans);font-size:var(--fs-label);font-weight:800;letter-spacing:.28em;line-height:1.5;text-transform:uppercase;color:var(--accent);margin:0 0 var(--sp-3);display:block;text-align:center}
 /* The whole kicker string centers as a single block: the left label,
    the dot and the right label are plain inline content, so the full
    string's width is what gets centered. The dot is a drawn circle
@@ -221,7 +222,7 @@ section{margin-top:var(--section-gap);scroll-margin-top:calc(var(--topchrome) + 
 /* The Today briefing hands off to the latest report in one deliberate beat:
    the divider dots and a single short gap, not two stacked section gaps */
 .interlude[data-view="today"]{margin-top:32px}
-#latest-report{margin-top:32px}
+#latest-report{margin-top:var(--sp-3)}
 .interlude .dots{display:flex;gap:clamp(10px,3vw,22px);align-items:center}
 .interlude .dots i{display:block;width:9px;height:9px;border-radius:50%;background:var(--ink)}
 .interlude .dots i.r{background:var(--accent)}

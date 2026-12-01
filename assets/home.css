@@ -144,7 +144,7 @@ nav.menu::before,nav.menu::after{width:34px}
 .kicker .k-left{white-space:nowrap}
 .kicker .k-dot{display:inline-block;width:.15em;height:.15em;border-radius:50%;background:var(--accent);margin:0 .55em;vertical-align:.22em}
 .kicker .k-right{white-space:nowrap}
-.headline{font-family:var(--display);font-weight:900;font-size:clamp(2.75rem,12.5vw,5.5rem);line-height:var(--lh-heading);text-wrap:balance;margin:-.24em 0 -.08em}
+.headline{font-family:var(--display);font-weight:900;font-size:clamp(2.6rem,11.5vw,5.25rem);line-height:var(--lh-heading);text-wrap:balance;margin:-.24em 0 -.08em}
 /* Page-open pop (Josh, Nov 30, 2026): every structural element pops
    into place once when the page opens — a short, subtle fade-and-rise,
    all at once, then the page is simply normal. Nothing is tied to
@@ -709,9 +709,9 @@ html{scroll-behavior:auto}
 .gplate.split-plate .lk-g{display:flex;flex-direction:column;flex:1}
 .gplate.split-plate .sp-rule{margin-top:auto}
 .gplate .sp-half{text-align:center;text-decoration:none;-webkit-tap-highlight-color:transparent}
-.gplate.split-plate{display:flex;margin:var(--sp-3) 0 var(--sp-2)}
+.gplate.split-plate{display:flex;margin:var(--sp-3) 0 0}
 .gplate.split-plate .sp-half{flex:1 1 0;min-width:0;padding:0 10px}
-.gplate-single{display:flex;justify-content:center;margin:var(--sp-3) 0 var(--sp-2)}
+.gplate-single{display:flex;justify-content:center;margin:var(--sp-3) 0 0}
 .gplate-single .sp-half{flex:none;padding:0}
 .gplate.ground-light .sp-half{color:#141310}
 .gplate.ground-light .sp-tag{color:#141310}

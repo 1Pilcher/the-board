@@ -134,7 +134,7 @@ nav.menu::before,nav.menu::after{width:34px}
    the whole stack: nav to the mirrored long rule under it, rule to
    kicker, kicker to heading, heading to the long rule under the
    heading (the edition line's 1px rule, copied), rule to content. */
-.nav-rule{border-top:1px solid var(--ink);margin:var(--sp-3) 0}
+.nav-rule{border-top:1px solid var(--ink);margin:var(--sp-3) 0 calc(var(--sp-3) - 2px)}
 .headline-block{text-align:center;margin:0 auto var(--sp-3);max-width:720px}
 .kicker{font-family:var(--sans);font-size:var(--fs-label);font-weight:800;letter-spacing:.28em;line-height:1.15;text-transform:uppercase;color:var(--accent);margin:0 0 var(--sp-3);display:block;text-align:center}
 /* The whole kicker string centers as a single block: the left label,
@@ -144,7 +144,7 @@ nav.menu::before,nav.menu::after{width:34px}
 .kicker .k-left{white-space:nowrap}
 .kicker .k-dot{display:inline-block;width:.15em;height:.15em;border-radius:50%;background:var(--accent);margin:0 .55em;vertical-align:.22em}
 .kicker .k-right{white-space:nowrap}
-.headline{font-family:var(--display);font-weight:900;font-size:clamp(2.5rem,11vw,4.75rem);line-height:var(--lh-heading);text-wrap:balance;margin:-.19em 0}
+.headline{font-family:var(--display);font-weight:900;font-size:clamp(2.75rem,12.5vw,5.5rem);line-height:var(--lh-heading);text-wrap:balance;margin:-.24em 0 -.08em}
 /* Page-open pop (Josh, Nov 30, 2026): every structural element pops
    into place once when the page opens — a short, subtle fade-and-rise,
    all at once, then the page is simply normal. Nothing is tied to
@@ -157,7 +157,7 @@ nav.menu::before,nav.menu::after{width:34px}
 .byline .dateline{font-weight:500;color:var(--gray);letter-spacing:.12em;text-transform:none;font-size:var(--fs-label)}
 .head-rule{border-top:1px solid var(--ink);margin:var(--sp-3) 0 0}
 @media(max-width:700px){
-.nav-rule{margin:var(--sp-2) 0}
+.nav-rule{margin:var(--sp-2) 0 calc(var(--sp-2) - 2px)}
 .headline-block{margin-bottom:var(--sp-2)}
 .kicker{margin-bottom:var(--sp-2)}
 .head-rule{margin-top:var(--sp-2)}
@@ -616,13 +616,16 @@ html{scroll-behavior:auto}
 #today .dy-draw{stroke-dashoffset:0}
 
 /* Page-open pop carve-out (Dec 1, 2026, Josh): the kill above predates
-   the page-wide pop and silently exempted the Latest view from it --
-   the whole #today section rose as one tall block while the other
-   views' elements pop individually, so Latest read as shallower.
-   The Latest view's structural children now pop exactly like every
-   other view's; everything deeper stays still. */
-#today>*,#today section>*{animation:pagepop .35s ease-out both!important}
-@media (prefers-reduced-motion:reduce){#today>*,#today section>*{animation:none!important}}
+   the page-wide pop and silently exempted the Latest view from it.
+   The Latest view now pops at the same structural depth as the
+   Reports view: the section as one block, then the lead story's
+   own pieces (photo, body) individually, like archive rows. The
+   two wrapper levels between them (#latest-report and its article)
+   do not pop, so no element rides more stacked transforms than a
+   Reports row does. Everything deeper stays still. */
+#today>*,#today section>*,#today article>*{animation:pagepop .35s ease-out both!important}
+#today>#latest-report,#today #latest-report>article{animation:none!important}
+@media (prefers-reduced-motion:reduce){#today>*,#today section>*,#today article>*{animation:none!important}}
 
 /* ================================================================
    G NAMEPLATE — CANONICAL (Josh, Nov 22, 2026). The standardized
@@ -669,10 +672,12 @@ html{scroll-behavior:auto}
    WIDTH -- it spans exactly the lockup's own width, its ends
    aligned with the outer ends of THE's flanking lines, and it
    is the same line as those flanks: 1px, currentColor. No
-   hover, press or focus growth anywhere. The width is set in
-   em per publication (the word image's height .71em times its
-   canvas aspect: Board 4.405em, Study 4.165em), so it tracks
-   the lockup at every size. The old 2.5rem short rule, its
+   hover, press or focus growth anywhere. Its width is
+   100% of the lockup block it sits inside, so its ends land
+   exactly on the outer ends of THE's flanking lines at every
+   size; on the split plate the two rules are pinned to a
+   shared baseline (flex column, margin-top:auto), so a
+   wrapped tagline cannot drop one rule below the other. The old 2.5rem short rule, its
    2px weight, the .25s growth transition, the :hover/:active/
    :focus-visible growth rules and the .pressing touch handler
    hook are all retired; the handler itself is inert.
@@ -698,10 +703,11 @@ html{scroll-behavior:auto}
 .gplate .le-the{font-size:clamp(.68rem,2vw,1.5rem);letter-spacing:.5em;padding-left:.5em;line-height:1;white-space:nowrap}
 .gplate .g-name{display:block;position:relative}
 .gplate .g-name img{display:block;height:.71em;width:auto;margin:0 auto}
-.gplate .sp-tag{font-family:"Cormorant Garamond",var(--display);font-style:italic;font-weight:600;font-size:clamp(.95rem,2.4vw,1.15rem);line-height:1.15;margin-top:10px}
-.gplate .sp-rule{display:block;height:1px;background:currentColor;margin:12px auto 0;font-size:clamp(1.6rem,6.9vw,5rem)}
-.gplate .sp-board .sp-rule{width:4.405em}
-.gplate .sp-study .sp-rule{width:4.165em}
+.gplate .sp-tag{font-family:"Cormorant Garamond",var(--display);font-style:italic;font-weight:600;font-size:clamp(.95rem,2.4vw,1.15rem);line-height:1.15;margin-top:10px;margin-bottom:12px}
+.gplate .sp-rule{display:block;width:100%;height:1px;background:currentColor;margin:0}
+.gplate.split-plate .sp-half{display:flex;flex-direction:column}
+.gplate.split-plate .lk-g{display:flex;flex-direction:column;flex:1}
+.gplate.split-plate .sp-rule{margin-top:auto}
 .gplate .sp-half{text-align:center;text-decoration:none;-webkit-tap-highlight-color:transparent}
 .gplate.split-plate{display:flex;margin:var(--sp-3) 0 var(--sp-2)}
 .gplate.split-plate .sp-half{flex:1 1 0;min-width:0;padding:0 10px}
@@ -727,14 +733,13 @@ html{scroll-behavior:auto}
 .gplate.gplate-single .lk-g{display:block}
 .gplate.gplate-single .le-the{font-size:.3em}
 .gplate.gplate-single .sp-tag{font-size:.23em;margin-top:.3em}
-.gplate.gplate-single .sp-rule{font-size:1em;margin-top:.15em}
+.gplate.gplate-single .sp-rule{margin-top:0}
 @media(max-width:380px){
   .gplate.gplate-single .sp-half{font-size:3.521rem}
 }
 @media(max-width:700px){
   .gplate .lk-g{font-size:clamp(1.6rem,7.5vw,3.4rem)}
-  .gplate .sp-tag{font-size:.92rem;margin-top:3px}
-  .gplate .sp-rule{margin-top:10px;font-size:clamp(1.6rem,7.5vw,3.4rem)}
+  .gplate .sp-tag{font-size:.92rem;margin-top:3px;margin-bottom:10px}
   .gplate.split-plate .sp-half{padding:0 4px}
 }
 @media (prefers-reduced-motion: reduce){

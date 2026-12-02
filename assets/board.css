@@ -1145,7 +1145,6 @@ body:has(.dy-front) nav.menu{display:none}
 @media (prefers-reduced-motion: reduce){
   .gplate .sp-rule{transition:none}
 }
-}
 
 /* Page-open pop: copied exactly from the homepages (assets/home.css)
    so every page of the site opens with the same uniform pop

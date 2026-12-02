@@ -1151,5 +1151,5 @@ body:has(.dy-front) nav.menu{display:none}
    (Josh, Dec 1, 2026): same keyframes, same .35s ease-out, same
    6px rise and .995 scale. On load only, never tied to scrolling. */
 @keyframes pagepop{from{opacity:0;transform:translateY(6px) scale(.995)}to{opacity:1;transform:none}}
-.page>*,section>*{animation:pagepop .35s ease-out both}
-@media (prefers-reduced-motion:reduce){.page>*,section>*{animation:none}}
+.page>*,section>*,body>nav.menu{animation:pagepop .35s ease-out both}
+@media (prefers-reduced-motion:reduce){.page>*,section>*,body>nav.menu{animation:none}}

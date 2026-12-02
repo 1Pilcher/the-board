@@ -105,15 +105,32 @@
   window.addEventListener("resize", function(){ centerActive(); fade(); }, { passive: true });
   window.addEventListener("orientationchange", function(){ centerActive(); fade(); }, { passive: true });
   if(document.fonts && document.fonts.ready){ document.fonts.ready.then(function(){ centerActive(); fade(); }); }
-  if(window.IntersectionObserver){
-    var spy = new IntersectionObserver(function(entries){
-      entries.forEach(function(e){
-        if(e.isIntersecting){ setActive(e.target.id); }
-      });
-    }, { rootMargin: "-40% 0px -55% 0px" });
-    Object.keys(links).forEach(function(id){
-      var el = document.getElementById(id); if(el){ spy.observe(el); }
+  // Two-point scrollspy: each section owns the territory between its
+  // own start point and the next section's start point. The active
+  // section is the last one whose start has crossed the reading line
+  // (40% down the viewport). The highlight therefore means the same
+  // thing in both scroll directions, with no dead zones: everything
+  // between a section's two points belongs to that section.
+  var spyIds = Object.keys(links).filter(function(id){ return document.getElementById(id); });
+  var spyLast = 0, spyTrail = null;
+  function spyUpdate(){
+    spyLast = Date.now();
+    if(!spyIds.length){ return; }
+    var line = window.innerHeight * 0.4;
+    var current = null;
+    spyIds.forEach(function(id){
+      if(document.getElementById(id).getBoundingClientRect().top <= line){ current = id; }
     });
+    if(current){ setActive(current); }
   }
+  function spySchedule(){
+    var wait = 50 - (Date.now() - spyLast);
+    if(wait <= 0){ spyUpdate(); }
+    else if(!spyTrail){ spyTrail = window.setTimeout(function(){ spyTrail = null; spyUpdate(); }, wait); }
+  }
+  window.addEventListener("scroll", spySchedule, { passive: true });
+  window.addEventListener("resize", spySchedule, { passive: true });
+  window.addEventListener("load", spySchedule, { passive: true });
+  spyUpdate();
   settleW(); fade();
 })();

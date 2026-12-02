@@ -747,4 +747,23 @@ html{scroll-behavior:auto}
 @media (prefers-reduced-motion: reduce){
   .gplate .sp-rule{transition:none}
 }
+
+/* NOTE: a stray extra closing brace sat directly above this comment
+   and silently killed the first @media block below it in Chrome's
+   parser (the phone rules never applied; verified Dec 1, 2026, late).
+   It was removed. Keep the brace balance of this file clean.
+   Heading-to-picture gap uniformity (Josh, Dec 1, 2026, late): the
+   Latest view's gap is the headline block's own margin, but the
+   Reports view stacked the first archive row's top padding on top of
+   it (58px vs 32px on phone), and on desktop the Latest grid's row
+   gap stacked on the margin instead (117px vs 83px). The rules below
+   make the visual gap from each view's headline to its first picture
+   the same on both tabs at both widths (phone ~32px, desktop ~83px),
+   measured on the rendered page. */
+@media (max-width:700px){
+  .archive-list .archive-row:first-child{padding-top:0}
+  [data-view="reports"] .headline-block, .headline-block[data-view="reports"]{margin-bottom:26px}
+}
+@media (min-width:701px){
+  [data-view="today"] .headline-block, .headline-block[data-view="today"]{margin-bottom:0}
 }

@@ -224,7 +224,7 @@ h1.headline{font-family:var(--display);font-weight:900;font-size:clamp(3rem,9.5v
 .byline{font-family:var(--sans);font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
 .byline .dateline{font-weight:500;color:var(--gray);letter-spacing:.14em;text-transform:none;font-size:.82rem}
 .byline-rule{width:54px;border-top:2px solid var(--ink);margin:var(--sp-2) auto 0}
-.scroll-cue{margin:var(--sp-5) auto 0;font-family:var(--sans);font-size:.64rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gray)}
+.scroll-cue{margin:var(--sp-4) auto 0;font-family:var(--sans);font-size:.64rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gray)}
 .scroll-cue::after{content:"";display:block;width:1px;height:44px;background:var(--gray);margin:var(--sp-2) auto 0;opacity:.6}
 
 /* ---------- Pinned media: full-bleed photos, page stays cream ---------- */

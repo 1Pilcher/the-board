@@ -60,9 +60,9 @@ h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(2.9rem,1
    bar, moved into the standard nav slot below the masthead, carrying the
    chapter titles. Sticky at the top of the screen, warm pill on the active
    chapter (board.js toggles .active), softened right edge fade. */
-#topstrip{background:#efe4c8;border-bottom:3px double var(--ink)}
+#topstrip{background:transparent;border-bottom:none}
 #progress{display:none!important}
-.menu.letternav{position:sticky;top:var(--topchrome);width:100%;max-width:none;margin:var(--sp-3) 0 0;padding:14px 24px;background:#efe4c8;border:none;border-bottom:3px double var(--ink);border-radius:0;box-shadow:none;gap:6px 14px;align-items:center;-webkit-mask-image:none!important;mask-image:none!important}
+.menu.letternav{position:sticky;top:0;width:100%;max-width:none;margin:var(--sp-3) 0 0;padding:14px 24px;background:#efe4c8;border:none;border-top:3px double var(--ink);border-bottom:3px double var(--ink);border-radius:0;box-shadow:none;gap:6px 14px;align-items:center;-webkit-mask-image:none!important;mask-image:none!important}
 .menu.letternav a{font-family:"PT Serif",Georgia,serif;font-size:.72rem;font-weight:400;letter-spacing:.24em;text-transform:uppercase;color:var(--soft);padding:6px 4px;border:none;border-bottom:2px solid transparent;border-radius:0;background:transparent;transition:none}
 .menu.letternav a:first-of-type{margin-left:0}
 .menu.letternav a.active{color:var(--ink);background:transparent;box-shadow:none;border-bottom:2px solid var(--ink);font-weight:700;animation:none;transform:none}

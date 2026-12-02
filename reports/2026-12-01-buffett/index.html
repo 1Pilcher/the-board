@@ -9,6 +9,8 @@
 <meta property="og:type" content="article">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,800;0,900;1,800&family=Cormorant+Garamond:ital,wght@1,600&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/board.css" />
 <style>
 :root{--paper:#f5eedd;--paper2:#efe5cd;--ink:#221c13;--soft:#57493a;--red:#a83226;--rule:#c9b992}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -46,19 +48,19 @@ h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(2.9rem,1
 @keyframes pagepop{from{opacity:0;transform:translateY(6px) scale(.995)}to{opacity:1;transform:none}}
 .page>*{animation:pagepop .35s ease-out both}
 @media (prefers-reduced-motion: reduce){.page>*{animation:none}}
+
+/* Standard-top fit (Dec 2, 2026): the letter .dek margin (bottom:0) collapsed
+   the standard dek-to-rule gap, and the frontispiece sat closer to the scroll
+   cue's line than the shared gap. Restore var(--section-gap) in both places,
+   headline block only. */
+.headline-block .dek{margin-bottom:var(--section-gap)}
+.plate.hero-plate{margin-top:var(--section-gap)}
 </style></head>
-<body><div class="page">
-<nav class="sitenav"><span class="brand">The Board</span><a href="../../" class="on">Latest</a><a href="../../#reports">Reports</a><a href="../../study/">The Study</a><a href="../../#purpose">Purpose</a></nav>
-<div class="letterhead"><span>The Board</span><span class="r">Omaha, Nebraska</span></div>
-<div class="lh-rule"></div><div class="lh-rule2"></div>
-<p class="dateline">December 1, 2026</p>
-<h1>The Shareholder</h1>
-<p class="dek">There is no single person in the world, living or dead, for whom the label fits better: Warren Buffett was the shareholder. He turned patience into the greatest fortune ever built, and he did it from one small office in Omaha, writing a single letter every year to the people who trusted him. This is his story, told plainly, the way he told everything.</p>
-<p class="byline">By Josh Pilcher</p>
-<div class="plate"><img src="https://1pilcher.github.io/the-board/assets/img/buffett-frontispiece.jpg" alt="Warren Buffett, frontispiece">
+<body><div id="topstrip" aria-hidden="true"></div> <div id="progress" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div> <div class="page" style="padding-bottom:0"> <div class="home-bar"><a class="home-link" href="https://1pilcher.github.io/the-board/" aria-label="Back to The Board homepage"><span class="arr" aria-hidden="true">&larr;</span> Home</a></div> <header class="masthead"> <div class="topline"><span class="side">Houston</span><span class="mid"></span><span class="side right">Evening Report</span></div> <div class="gplate gplate-single ground-light"> <div class="sp-half sp-board"> <span class="lk lk-g"><span class="le-row"><span class="le-rule" aria-hidden="true"></span><span class="le-the">THE</span><span class="le-rule" aria-hidden="true"></span></span><span class="g-name"><span class="g-word">Board</span></span> <div class="sp-tag">What&#x27;s actually going on.</div> <span class="sp-rule" aria-hidden="true"></span></span> </div> </div> <div class="edition-line"><span>Tuesday, December 1, 2026</span><span class="c">By Josh Pilcher</span></div> </header> </div> <nav class="menu" id="menu" data-fade="right" aria-label="Chapters"> <a href="#bicycle">The Bicycle</a> <a href="#student">The Student</a> <a href="#partnership">The Partnership</a> <a href="#mill">The Mill</a> <a href="#machine">The Machine</a> <a href="#blueprint">The Blueprint</a> <a href="#storms">The Storms</a> <a href="#rescuer">The Rescuer</a> <a href="#giving">The Giving</a> <a href="#last-letter">The Last Letter</a> </nav> <div class="page" style="padding-top:0"> <div class="headline-block"> <p class="kicker">The Board</p> <h1 class="headline">The Shareholder</h1> <p class="dek">There is no single person in the world, living or dead, for whom the label fits better: Warren Buffett was the shareholder. He turned patience into the greatest fortune ever built, and he did it from one small office in Omaha, writing a single letter every year to the people who trusted him. This is his story, told plainly, the way he told everything.</p> <div class="byline-rule"></div> <div class="scroll-cue">Scroll</div> </div>
+<div class="plate hero-plate"><img src="https://1pilcher.github.io/the-board/assets/img/buffett-frontispiece.jpg" alt="Warren Buffett, frontispiece">
 <p class="cap">The frontispiece. Warren Buffett in his nineties, in the office he never left, behind the desk he never replaced.</p></div>
 <div class="orn"><span class="l"></span><span class="d"></span><span class="l"></span></div>
-<div class="chap"><p class="no">Chapter One</p><h2>The Boy on the Bicycle</h2></div>
+<div class="chap" id="bicycle"><p class="no">Chapter One</p><h2>The Boy on the Bicycle</h2></div>
 <div class="plate wide"><img src="https://1pilcher.github.io/the-board/assets/img/buffett-paper-route.jpg" alt="Wood-engraving plate, Chapter 1">
 <p class="cap">The paper route, Washington, 1943. The Westchester run, senators and justices, at half past four in the morning.</p></div>
 <div class="body">
@@ -85,7 +87,7 @@ h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(2.9rem,1
 <p>Hold that picture, because it is the whole life in miniature. He did not do the work. He owned the thing that did the work. Then he waited, and the waiting paid him.</p>
 </div>
 <div class="orn"><span class="l"></span><span class="d"></span><span class="l"></span></div>
-<div class="chap"><p class="no">Chapter Two</p><h2>The Student</h2></div>
+<div class="chap" id="student"><p class="no">Chapter Two</p><h2>The Student</h2></div>
 <div class="plate "><img src="https://1pilcher.github.io/the-board/assets/img/buffett-student.jpg" alt="Wood-engraving plate, Chapter 2">
 <p class="cap">The student, 1951. Knocking at GEICO&#x27;s door on a Saturday morning, briefcase in hand, hoping someone is inside.</p></div>
 <div class="body">
@@ -107,8 +109,8 @@ h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(2.9rem,1
 <p>One hundred dollars. Everything that follows, the trillion-dollar company, the fortune given away, the century&#x27;s greatest record, starts with seven people in Omaha trusting a twenty-five-year-old, and a hundred dollars of his own money on the table beside theirs.</p>
 </div>
 <div class="orn"><span class="l"></span><span class="d"></span><span class="l"></span></div>
-<div class="chap"><p class="no">Chapter Three</p><h2>The Partnership</h2></div>
-<div class="plate wide"><div class="blank" style="aspect-ratio:3/2"><span>Plate to come</span></div></div>
+<div class="chap" id="partnership"><p class="no">Chapter Three</p><h2>The Partnership</h2></div>
+<div class="plate wide"><img src="https://1pilcher.github.io/the-board/assets/img/buffett-partnership.jpg" alt="Wood-engraving plate, Chapter 3"> <p class="cap">The partnership, 1962. Typing the partners&#x27; letters at the kitchen table, long after the house has gone to sleep.</p></div>
 <div class="body">
 <p>For thirteen years, the partnership was close to perfect.</p>
 <p>From 1957 to 1969, Buffett Partnership compounded at 29.5 percent a year. The Dow, over the same years, managed 7.4 percent. In total the partnership gained 2,795 percent while the Dow gained 153 percent.</p>
@@ -134,7 +136,7 @@ h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(2.9rem,1
 <p>The partners were paid out in cash and stock. Much of the stock was in a New England textile company called Berkshire Hathaway, which Warren had been buying, angrily, since 1962. It was the worst thing he owned. It is time to talk about the mill.</p>
 </div>
 <div class="orn"><span class="l"></span><span class="d"></span><span class="l"></span></div>
-<div class="chap"><p class="no">Chapter Four</p><h2>The Mill</h2></div>
+<div class="chap" id="mill"><p class="no">Chapter Four</p><h2>The Mill</h2></div>
 <div class="plate wide"><img src="https://1pilcher.github.io/the-board/assets/img/buffett-mill.jpg" alt="Wood-engraving plate, Chapter 4">
 <p class="cap">The mill. The dying textile business he took out of spite, kept out of loyalty, and named everything after.</p></div>
 <div class="body">
@@ -155,7 +157,7 @@ h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(2.9rem,1
 <p>He never changed the name. He never hid the mistake. He built the monument on top of it and let the name tell on him forever.</p>
 </div>
 <div class="orn"><span class="l"></span><span class="d"></span><span class="l"></span></div>
-<div class="chap"><p class="no">Chapter Five</p><h2>The Machine</h2></div>
+<div class="chap" id="machine"><p class="no">Chapter Five</p><h2>The Machine</h2></div>
 <div class="plate wide"><img src="https://1pilcher.github.io/the-board/assets/img/buffett-machine.jpg" alt="Wood-engraving plate, Chapter 5">
 <p class="cap">The machine. Float, gathered like water behind a dam, and poured into businesses that earn.</p></div>
 <div class="body">
@@ -178,8 +180,8 @@ h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(2.9rem,1
 <p>In 1972, Charlie Munger taught him to pay for that kind of business properly, and the boy who bought cigar butts became the man the world knows.</p>
 </div>
 <div class="orn"><span class="l"></span><span class="d"></span><span class="l"></span></div>
-<div class="chap"><p class="no">Chapter Six</p><h2>The Partner&#x27;s Blueprint</h2></div>
-<div class="plate wide"><div class="blank" style="aspect-ratio:3/2"><span>Plate to come</span></div></div>
+<div class="chap" id="blueprint"><p class="no">Chapter Six</p><h2>The Partner&#x27;s Blueprint</h2></div>
+<div class="plate wide"><img src="https://1pilcher.github.io/the-board/assets/img/buffett-sees.jpg" alt="Wood-engraving plate, Chapter 6"> <p class="cap">The partner&#x27;s blueprint, 1972. Buffett and Munger at See&#x27;s Candies, learning what a great business is worth.</p></div>
 <div class="body">
 <p>See&#x27;s Candies was a California institution, boxed chocolates sold in black-and-white shops, beloved in the way only a food people grew up with can be beloved. In 1972 its owners offered it to Blue Chip Stamps, the trading-stamp company Warren and Charlie controlled together.</p>
 <p>The numbers offended everything Warren had learned from Graham. See&#x27;s earned under $5 million before tax on just $8 million of capital. Wonderful economics. But the sellers wanted $30 million, nearly four times the capital in the business. Cigar-butt men do not pay four times anything.</p>
@@ -199,8 +201,9 @@ h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(2.9rem,1
 <p>The next chapter is the one he would insist on. Because the record, told honestly, is not a staircase. It is a staircase with scorch marks on it, and he put the scorch marks in his own letters, in ink, where everyone could read them.</p>
 </div>
 <div class="orn"><span class="l"></span><span class="d"></span><span class="l"></span></div>
-<div class="chap"><p class="no">Chapter Seven</p><h2>The Storms</h2></div>
-<div class="plate wide"><div class="blank" style="aspect-ratio:3/2"><span>Plate to come</span></div></div>
+<div class="chap" id="storms"><p class="no">Chapter Seven</p><h2>The Storms</h2></div>
+<div class="plate wide"><img src="https://1pilcher.github.io/the-board/assets/img/buffett-storms.jpg" alt="Wood-engraving plate, Chapter 7">
+<p class="cap">The storms, 1991. Testifying before Congress in the Salomon crisis, the worst winter of his life.</p></div>
 <div class="body">
 <p>In August 1991, Salomon Brothers confessed that one of its traders had been cheating at United States Treasury auctions, and that its top men had known for months and said nothing.</p>
 <p>Berkshire owned $700 million of Salomon preferred stock. The Treasury, furious, moved to bar Salomon from the auctions entirely, which would have killed the firm within days.</p>
@@ -228,7 +231,7 @@ h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(2.9rem,1
 <p>It is that his errors were survivable by design, margin of safety, no borrowed money, no position big enough to kill the reservoir, and that he published them himself, in his own letters, with the figures attached, so that the record of the greatest investor who ever lived is also a record of his failures, written by the man who made them.</p>
 </div>
 <div class="orn"><span class="l"></span><span class="d"></span><span class="l"></span></div>
-<div class="chap"><p class="no">Chapter Eight</p><h2>The Rescuer</h2></div>
+<div class="chap" id="rescuer"><p class="no">Chapter Eight</p><h2>The Rescuer</h2></div>
 <div class="plate "><img src="https://1pilcher.github.io/the-board/assets/img/buffett-rescuer.jpg" alt="Wood-engraving plate, Chapter 8">
 <p class="cap">The rescuer, 2008. The calls came to Omaha because Omaha was where the money had sat still for fifty years.</p></div>
 <div class="body">
@@ -246,7 +249,7 @@ h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(2.9rem,1
 <p>The boy had bought forty acres that another man farmed. The man now bought the railroad that crossed a continent, and collected from everything that moved on it. The method had not changed since the bicycle. The scale had become the country itself.</p>
 </div>
 <div class="orn"><span class="l"></span><span class="d"></span><span class="l"></span></div>
-<div class="chap"><p class="no">Chapter Nine</p><h2>The Giving</h2></div>
+<div class="chap" id="giving"><p class="no">Chapter Nine</p><h2>The Giving</h2></div>
 <div class="plate wide"><div class="blank" style="aspect-ratio:3/2"><span>Plate to come</span></div></div>
 <div class="body">
 <p>Start with the strangest instruction Warren Buffett ever left.</p>
@@ -266,8 +269,9 @@ h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(2.9rem,1
 <p>The fortune would end where it began, with the family, and then it would end altogether, on purpose.</p>
 </div>
 <div class="orn"><span class="l"></span><span class="d"></span><span class="l"></span></div>
-<div class="chap"><p class="no">Chapter Ten</p><h2>The Last Letter</h2></div>
-<div class="plate "><div class="blank" style="aspect-ratio:3/4"><span>Plate to come</span></div></div>
+<div class="chap" id="last-letter"><p class="no">Chapter Ten</p><h2>The Last Letter</h2></div>
+<div class="plate wide"><img src="https://1pilcher.github.io/the-board/assets/img/buffett-last-letter.jpg" alt="Wood-engraving plate, Chapter 10">
+<p class="cap">The last letter. The lamp still on, the letter finished, the chair empty.</p></div>
 <div class="body">
 <p>The last act had one more proof of the blueprint in it. In 2016 Berkshire bought just over $1 billion of Apple, a first purchase made by one of his two investing lieutenants; Charlie later said it was Ted Weschler.</p>
 <p>Warren studied the thing until he understood it as a consumer business rather than a technology, and scaled it into the largest position Berkshire had ever held: $36 billion of cost, worth $174.3 billion at the end of 2023.</p>
@@ -294,4 +298,5 @@ h1{font-family:"Playfair Display",serif;font-weight:900;font-size:clamp(2.9rem,1
 <p>He never did.</p>
 </div>
 <p class="foot">The Board &middot; December 1, 2026</p>
-</div></body></html>
+</div><script src="../../assets/board.js"></script>
+</body></html>

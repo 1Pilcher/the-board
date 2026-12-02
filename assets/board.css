@@ -220,12 +220,12 @@ nav.menu[data-fade="both"]{-webkit-mask-image:linear-gradient(90deg,transparent 
 .headline-block{text-align:center;margin:var(--section-gap) auto;max-width:900px}
 .kicker{font-family:var(--sans);font-size:.72rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);margin:0 0 var(--sp-3)}
 h1.headline{font-family:var(--display);font-weight:900;font-size:clamp(3rem,9.5vw,6.6rem);line-height:.98;letter-spacing:-.01em;margin:0 0 var(--sp-4);text-wrap:balance}
-.dek{font-style:italic;font-size:clamp(1.15rem,2.9vw,1.45rem);line-height:1.55;color:var(--ink-soft);max-width:640px;margin:0 auto var(--sp-4)}
+.dek{font-style:italic;font-size:clamp(1.15rem,2.9vw,1.45rem);line-height:1.55;color:var(--ink-soft);max-width:640px;margin:0 auto var(--section-gap)}
 .byline{font-family:var(--sans);font-size:.78rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
 .byline .dateline{font-weight:500;color:var(--gray);letter-spacing:.14em;text-transform:none;font-size:.82rem}
-.byline-rule{width:54px;border-top:2px solid var(--ink);margin:var(--sp-2) auto 0}
-.scroll-cue{margin:var(--sp-4) auto 0;font-family:var(--sans);font-size:.64rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gray)}
-.scroll-cue::after{content:"";display:block;width:1px;height:44px;background:var(--gray);margin:var(--sp-2) auto 0;opacity:.6}
+.byline-rule{width:54px;border-top:2px solid var(--ink);margin:0 auto}
+.scroll-cue{margin:var(--section-gap) auto 0;font-family:var(--sans);font-size:.64rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gray)}
+.scroll-cue::after{content:"";display:block;width:1px;height:44px;background:var(--gray);margin:var(--section-gap) auto 0;opacity:.6}
 
 /* ---------- Pinned media: full-bleed photos, page stays cream ---------- */
 /* The page never changes colour: cream paper and ink from the

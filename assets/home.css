@@ -78,8 +78,6 @@ a{color:inherit}
 .masthead .topline .side.right{text-align:right;margin-right:-.18em}
 .nameplate{font-family:var(--display);font-weight:900;font-size:clamp(2.8rem,10vw,5.4rem);letter-spacing:.16em;line-height:1.08;margin:var(--sp-3) 0 var(--sp-1);text-indent:.16em}
 .tagline{font-family:"Cormorant Garamond",var(--display);font-style:italic;font-weight:600;font-size:clamp(1.2rem,3vw,1.5rem);color:var(--ink-soft);margin:0 0 var(--sp-2)}
-.double-rule{border-top:3px solid var(--accent);position:relative;margin-top:4px}
-.double-rule::after{content:"";display:block;border-top:1px solid var(--accent);margin-top:3px}
 .edition-line{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:var(--sp-1) 2px;border-bottom:1px solid var(--ink);font-family:var(--sans);font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-soft)}
 .edition-line>span{flex:1 1 0;min-width:0}
 .edition-line>span:first-child{text-align:left}
@@ -618,15 +616,15 @@ html{scroll-behavior:auto}
 
 /* Page-open pop carve-out (Dec 1, 2026, Josh): the kill above predates
    the page-wide pop and silently exempted the Latest view from it.
-   The Latest view now pops at the same structural depth as the
-   Reports view: the section as one block, then the lead story's
-   own pieces (photo, body) individually, like archive rows. The
-   two wrapper levels between them (#latest-report and its article)
-   do not pop, so no element rides more stacked transforms than a
-   Reports row does. Everything deeper stays still. */
-#today>*,#today section>*,#today article>*{animation:pagepop .35s ease-out both!important}
-#today>#latest-report,#today #latest-report>article{animation:none!important}
-@media (prefers-reduced-motion:reduce){#today>*,#today section>*,#today article>*{animation:none!important}}
+   Every view is now built the same way: the section pops as one
+   block, its direct children pop (headline block, content
+   wrapper), and everything deeper rides, exactly like the archive
+   rows ride the archive list on the Reports view. The Latest
+   view's headline block lives inside #today like the other views'
+   blocks, so the single rule below gives Latest the identical
+   depth profile: section, headline block, #latest-report. */
+#today>*{animation:pagepop .35s ease-out both!important}
+@media (prefers-reduced-motion:reduce){#today>*{animation:none!important}}
 
 /* ================================================================
    G NAMEPLATE — CANONICAL (Josh, Nov 22, 2026). The standardized
@@ -703,7 +701,10 @@ html{scroll-behavior:auto}
 .gplate .le-rule{flex:1 1 0;height:1px;background:currentColor}
 .gplate .le-the{font-size:clamp(.68rem,2vw,1.5rem);letter-spacing:.5em;padding-left:.5em;line-height:1;white-space:nowrap}
 .gplate .g-name{display:block;position:relative}
-.gplate .g-name img{display:block;height:.71em;width:auto;margin:0 auto}
+.gplate .g-word{display:block;font-weight:900;text-transform:uppercase;letter-spacing:.07em;line-height:.71;text-align:center}
+.gplate .sp-board .g-word{color:#CE2029}
+.gplate .sp-study .g-word{color:#3D68E6}
+.gplate.ground-dark .sp-board .g-word{color:#E04A44}
 .gplate .sp-tag{font-family:"Cormorant Garamond",var(--display);font-style:italic;font-weight:600;font-size:clamp(.95rem,2.4vw,1.15rem);line-height:1.15;margin-top:10px;margin-bottom:12px}
 .gplate .sp-rule{display:block;width:100%;height:1px;background:currentColor;margin:0}
 .gplate.split-plate .sp-half{display:flex;flex-direction:column}

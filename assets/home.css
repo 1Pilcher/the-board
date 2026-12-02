@@ -421,6 +421,7 @@ html{scroll-behavior:auto}
 @media(min-width:1000px){
   #today:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px;row-gap:var(--sp-6);align-items:start}
   #today>*{min-width:0}
+  #today>.headline-block{grid-column:1/-1}
   #today>#latest-report{grid-column:1/-1}
 }
 

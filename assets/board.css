@@ -1106,7 +1106,7 @@ body:has(.dy-front) nav.menu{display:none}
 .gplate .sp-board .g-word{color:#CE2029}
 .gplate .sp-study .g-word{color:#3D68E6}
 .gplate.ground-dark .sp-board .g-word{color:#E04A44}
-.gplate .sp-tag{font-family:"Cormorant Garamond",var(--display);font-style:italic;font-weight:600;font-size:clamp(.95rem,2.4vw,1.15rem);line-height:1.15;margin-top:10px;margin-bottom:12px}
+.gplate .sp-tag{font-family:"Cormorant Garamond",var(--display);font-style:italic;font-weight:600;font-size:clamp(.95rem,2.4vw,1.15rem);line-height:1.15;margin-top:.62em;margin-bottom:12px}
 .gplate .sp-rule{display:block;width:100%;height:1px;background:currentColor;margin:0}
 .gplate .sp-half{text-align:center;text-decoration:none;-webkit-tap-highlight-color:transparent}
 .gplate.split-plate{display:flex;margin:var(--sp-3) 0 0}
@@ -1132,14 +1132,14 @@ body:has(.dy-front) nav.menu{display:none}
    space above it is the plate's margin, like the split plate. */
 .gplate.gplate-single .lk-g{display:block}
 .gplate.gplate-single .le-the{font-size:.3em}
-.gplate.gplate-single .sp-tag{font-size:.23em;margin-top:.3em}
+.gplate.gplate-single .sp-tag{font-size:.23em;margin-top:.62em}
 .gplate.gplate-single .sp-rule{margin-top:0}
 @media(max-width:380px){
   .gplate.gplate-single .sp-half{font-size:3.521rem}
 }
 @media(max-width:700px){
   .gplate .lk-g{font-size:clamp(1.6rem,7.5vw,3.4rem)}
-  .gplate .sp-tag{font-size:.92rem;margin-top:3px;margin-bottom:10px}
+  .gplate .sp-tag{font-size:.92rem;margin-top:.62em;margin-bottom:10px}
   .gplate.split-plate .sp-half{padding:0 4px}
 }
 @media (prefers-reduced-motion: reduce){

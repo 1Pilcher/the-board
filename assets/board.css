@@ -246,8 +246,13 @@ h1.headline{font-family:var(--display);font-weight:900;font-size:clamp(3rem,9.5v
 .pin-text h2{font-family:var(--display);font-weight:900;font-size:clamp(2.4rem,7vw,4.6rem);line-height:1;margin:0 0 16px;max-width:13ch;text-wrap:balance;color:var(--paper)}
 .pin-text .big{font-family:var(--sans);font-weight:900;font-size:clamp(3.4rem,12vw,7.5rem);line-height:.95;letter-spacing:-.03em;display:block;margin:0 0 var(--sp-1);color:var(--paper)}
 .pin-text p{font-size:clamp(1rem,2.4vw,1.18rem);line-height:1.6;max-width:580px;color:var(--paper);margin:0}
-.pin-cap{position:relative;z-index:5;background:var(--paper);font-family:var(--sans);font-size:.7rem;line-height:1.55;color:var(--ink-soft);padding:10px 22px 0;max-width:1120px;margin:0 auto}
+.pin-cap{position:relative;z-index:5;background:var(--paper);font-family:var(--sans);font-size:.7rem;line-height:1.55;color:var(--ink-soft);padding:10px 22px var(--sp-4);max-width:1120px;margin:0 auto}
 .pin-cap strong{color:var(--ink)}
+/* Coffee to Kalshi fence: that page stays pixel-identical, always.
+   Its .page carries the repo's only "nv" class; hold its caption
+   join at the original 0 bottom padding (set Dec 9, 2026, when the
+   caption-to-text gap below was opened for every other report). */
+.pin-cap:has(+ .page.nv){padding-bottom:0}
 /* Tight photo-to-caption joins: no dead scroll, no section gap
    between a picture and the words that belong to it. The pin
    wrapper is only 3vh taller than its stage (below, inline),

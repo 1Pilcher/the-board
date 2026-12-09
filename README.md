@@ -21,51 +21,59 @@ The Board takes one subject whole, whatever it is: a rivalry, a company, a perso
 <table>
   <tr>
     <td width="50%" align="center">
+      <a href="https://1pilcher.github.io/the-board/reports/2026-12-08-nuclear/"><img src="assets/previews/the-missing-reactors.jpg" alt="The Missing Reactors" width="100%"></a><br>
+      <a href="https://1pilcher.github.io/the-board/reports/2026-12-08-nuclear/"><b>The Missing Reactors</b></a><br>
+      <sub>December 8, 2026</sub>
+    </td>
+    <td width="50%" align="center">
       <a href="https://1pilcher.github.io/the-board/reports/2026-12-01-buffett/"><img src="assets/previews/the-shareholder.jpg" alt="The Shareholder" width="100%"></a><br>
       <a href="https://1pilcher.github.io/the-board/reports/2026-12-01-buffett/"><b>The Shareholder</b></a><br>
       <sub>December 1, 2026</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <a href="https://1pilcher.github.io/the-board/reports/2026-11-28-why-we-enjoy/"><img src="assets/previews/why-we-enjoy.jpg" alt="Why We Enjoy Sarcasm, Music, and Art" width="100%"></a><br>
       <a href="https://1pilcher.github.io/the-board/reports/2026-11-28-why-we-enjoy/"><b>Why We Enjoy Sarcasm, Music, and Art</b></a><br>
       <sub>November 28, 2026</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <a href="https://1pilcher.github.io/the-board/reports/2026-11-20-power-of-the-people/"><img src="assets/previews/2026-11-20-power-of-the-people.jpg" alt="The Power of the People" width="100%"></a><br>
       <a href="https://1pilcher.github.io/the-board/reports/2026-11-20-power-of-the-people/"><b>The Power of the People</b></a><br>
       <sub>November 20, 2026</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <a href="https://1pilcher.github.io/the-board/reports/2026-11-13-from-sand-to-signal/"><img src="assets/previews/2026-11-13-from-sand-to-signal.jpg" alt="The iPhone, From Sand to Signal" width="100%"></a><br>
       <a href="https://1pilcher.github.io/the-board/reports/2026-11-13-from-sand-to-signal/"><b>The iPhone, From Sand to Signal</b></a><br>
       <sub>November 13, 2026</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <a href="https://1pilcher.github.io/the-board/reports/2026-11-11-coffee-to-kalshi/"><img src="assets/previews/2026-11-11-coffee-to-kalshi.jpg" alt="Coffee to Kalshi" width="100%"></a><br>
       <a href="https://1pilcher.github.io/the-board/reports/2026-11-11-coffee-to-kalshi/"><b>Coffee to Kalshi</b></a><br>
       <sub>November 11, 2026</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <a href="https://1pilcher.github.io/the-board/reports/2026-11-10-elon-physics/"><img src="assets/previews/2026-11-10-elon-physics.jpg" alt="Elon Musk vs. Physics" width="100%"></a><br>
       <a href="https://1pilcher.github.io/the-board/reports/2026-11-10-elon-physics/"><b>Elon Musk vs. Physics</b></a><br>
       <sub>November 10, 2026</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <a href="https://1pilcher.github.io/the-board/reports/2026-11-10-disney/"><img src="assets/previews/2026-11-10-disney.jpg" alt="What Is Disney Anymore?" width="100%"></a><br>
       <a href="https://1pilcher.github.io/the-board/reports/2026-11-10-disney/"><b>What Is Disney Anymore?</b></a><br>
       <sub>November 10, 2026</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" align="center">
       <a href="https://1pilcher.github.io/the-board/reports/2026-11-09-usa-vs-china-ai/"><img src="assets/previews/2026-11-09-usa-vs-china-ai.jpg" alt="USA vs China: Artificial Intelligence" width="100%"></a><br>
       <a href="https://1pilcher.github.io/the-board/reports/2026-11-09-usa-vs-china-ai/"><b>USA vs China: Artificial Intelligence</b></a><br>
       <sub>November 9, 2026</sub>
     </td>
+    <td width="50%"></td>
   </tr>
   <tr>
     <td colspan="2" align="center">
